@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Codizn</title>
+  <meta name="description" content="Get in touch with Codizn for digital design, web development, branding, and marketing services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Codizn</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="aboutus.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contactUs.html" class="btn btn-cta nav-active">Get in Touch</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Contact Us</h1>
+        <p class="page-subtitle">Ready to transform your digital presence? Let’s build something that converts.</p>
+      </div>
+    </section>
+
+    <section class="page-content contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>Have a project in mind or want to know how we can help? Reach out and we’ll get back to you soon.</p>
+            <ul class="contact-details">
+              <li>
+                <strong>Email</strong>
+                <a href="mailto:hello@codizn.com">hello@codizn.com</a>
+              </li>
+              <li>
+                <strong>Website</strong>
+                <a href="https://codizn.com" target="_blank" rel="noopener">codizn.com</a>
+              </li>
+            </ul>
+            <a href="mailto:hello@codizn.com?subject=Project%20Inquiry" class="btn btn-primary btn-large">Send an Email</a>
+          </div>
+          <div class="contact-form-wrap">
+            <h2>Send a Message</h2>
+            <form class="contact-form" action="#" method="get" id="contact-form">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name" />
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="your@email.com" />
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project or inquiry" />
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <p class="form-note">You can also email us directly at <a href="mailto:hello@codizn.com">hello@codizn.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Codizn</a>
+          <p class="footer-tagline">Digital Design, Development & Marketing</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="aboutus.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="blogs.html">Blogs</a>
+          <a href="contactUs.html">Get in Touch</a>
+        </nav>
+        <div class="footer-contact">
+          <a href="mailto:hello@codizn.com">hello@codizn.com</a>
+        </div>
+        <p class="footer-copy">&copy; Codizn. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
